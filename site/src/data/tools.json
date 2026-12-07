@@ -453,7 +453,13 @@
         "protocol"
       ],
       "pricing": "Free",
-      "featured": true
+      "featured": true,
+      "links": [
+        {
+          "label": "WordPress.org",
+          "url": "https://wordpress.org/plugins/mcp-adapter/"
+        }
+      ]
     },
     {
       "name": "AI Services",
@@ -664,19 +670,6 @@
       "pricing": "Free"
     },
     {
-      "name": "AI Provider for Perplexity",
-      "description": "Adds Perplexity's Sonar models so any plugin built on the WP AI Client can generate web-grounded, cited text.",
-      "url": "https://wordpress.org/plugins/ai-provider-for-perplexity/",
-      "category": "community-providers",
-      "added": "2026-09-25",
-      "tags": [
-        "provider",
-        "perplexity",
-        "ai-client"
-      ],
-      "pricing": "Free"
-    },
-    {
       "name": "Ultimate AI Connector for Compatible Endpoints",
       "description": "Connects the WordPress 7.0 AI Client to any OpenAI-compatible endpoint (Ollama, LM Studio, OpenRouter, Groq, and ~110 presets).",
       "url": "https://wordpress.org/plugins/ultimate-ai-connector-compatible-endpoints/",
@@ -690,6 +683,34 @@
         "ai-client"
       ],
       "pricing": "Open Source"
+    },
+    {
+      "name": "Vercel AI Gateway provider",
+      "description": "Connector for text, image and video models through one Vercel AI Gateway key.",
+      "url": "https://wordpress.org/plugins/vercel-ai-gateway-provider/",
+      "category": "community-providers",
+      "added": "2026-12-08",
+      "tags": [
+        "provider",
+        "multi-model"
+      ],
+      "pricing": "Free"
+    },
+    {
+      "name": "Abilities Relay",
+      "description": "Relays WordPress Abilities to browser AI agents as WebMCP tools, with a confirm card before any call that is not read-only. Early development; needs WordPress 6.9+ and Chrome with WebMCP enabled.",
+      "url": "https://github.com/laxmariappan/abilities-relay",
+      "github": "https://github.com/laxmariappan/abilities-relay",
+      "category": "abilities-api",
+      "added": "2026-12-08",
+      "type": "Plugin",
+      "tags": [
+        "abilities-api",
+        "webmcp",
+        "browser-agents"
+      ],
+      "pricing": "Open Source",
+      "featured": true
     },
     {
       "name": "Lax Abilities Toolkit",
@@ -856,6 +877,18 @@
         "wp-cli",
         "official",
         "cli"
+      ],
+      "pricing": "Free"
+    },
+    {
+      "name": "WebMCP Bridge",
+      "description": "Exposes a site to AI agents through WebMCP, REST/OpenAPI and a remote MCP server.",
+      "url": "https://wordpress.org/plugins/webmcp-bridge/",
+      "category": "abilities-api",
+      "added": "2026-12-08",
+      "tags": [
+        "webmcp",
+        "mcp"
       ],
       "pricing": "Free"
     },
@@ -1097,6 +1130,32 @@
       "pricing": "Freemium"
     },
     {
+      "name": "Members",
+      "description": "Membership and user role editor that can now be managed with an AI assistant.",
+      "url": "https://wordpress.org/plugins/members/",
+      "category": "abilities-plugins",
+      "added": "2026-12-08",
+      "tags": [
+        "membership",
+        "ai-assistant"
+      ],
+      "pricing": "Freemium"
+    },
+    {
+      "name": "Groundhogg",
+      "description": "CRM and marketing automation with abilities that let agents build flows, write emails and manage contacts.",
+      "url": "https://wordpress.org/plugins/groundhogg/",
+      "github": "https://github.com/groundhoggwp/groundhogg",
+      "category": "abilities-plugins",
+      "added": "2026-12-08",
+      "tags": [
+        "crm",
+        "abilities-api",
+        "automation"
+      ],
+      "pricing": "Freemium"
+    },
+    {
       "name": "WordPress MCP Adapter",
       "description": "Official WordPress MCP adapter bridging the Abilities API to MCP-compatible AI agents. 820+ stars.",
       "url": "https://github.com/WordPress/mcp-adapter",
@@ -1110,7 +1169,13 @@
         "official",
         "protocol"
       ],
-      "pricing": "Free"
+      "pricing": "Free",
+      "links": [
+        {
+          "label": "WordPress.org",
+          "url": "https://wordpress.org/plugins/mcp-adapter/"
+        }
+      ]
     },
     {
       "name": "WordPress.org Plugin Directory MCP Server",
@@ -1554,6 +1619,114 @@
       "pricing": "Open Source"
     },
     {
+      "name": "Cowboy MCP",
+      "description": "MCP server plugin for Claude, ChatGPT, Gemini and Cursor, with undo for changes.",
+      "url": "https://wordpress.org/plugins/cowboy-mcp/",
+      "category": "mcp",
+      "added": "2026-12-08",
+      "tags": [
+        "mcp",
+        "claude"
+      ],
+      "pricing": "Free",
+      "group": "Plugins (WordPress.org)"
+    },
+    {
+      "name": "WSP MCP AI Agents Connector",
+      "description": "MCP plugin with 300+ tools for managing a site by chat.",
+      "url": "https://wordpress.org/plugins/wsp-mcp-ai-agents-connector/",
+      "category": "mcp",
+      "added": "2026-12-08",
+      "tags": [
+        "mcp",
+        "claude"
+      ],
+      "pricing": "Free",
+      "group": "Plugins (WordPress.org)"
+    },
+    {
+      "name": "NibWP",
+      "description": "Self-hosted MCP server built on the core Abilities API, with no relay or account.",
+      "url": "https://wordpress.org/plugins/nibwp/",
+      "category": "mcp",
+      "added": "2026-12-08",
+      "tags": [
+        "mcp",
+        "abilities-api",
+        "self-hosted"
+      ],
+      "pricing": "Free",
+      "group": "Plugins (WordPress.org)"
+    },
+    {
+      "name": "EMCP Lite",
+      "description": "MCP server for designing Elementor and block editor pages, with brand kits, change history and undo.",
+      "url": "https://wordpress.org/plugins/emcp-lite/",
+      "category": "mcp",
+      "added": "2026-12-08",
+      "tags": [
+        "mcp",
+        "elementor",
+        "block-editor"
+      ],
+      "pricing": "Freemium",
+      "group": "Plugins (WordPress.org)"
+    },
+    {
+      "name": "WPZOOM AI Connect",
+      "description": "Edit pages, theme settings and design sections from Claude or ChatGPT over MCP.",
+      "url": "https://wordpress.org/plugins/wpzoom-ai-connect/",
+      "category": "mcp",
+      "added": "2026-12-08",
+      "tags": [
+        "mcp",
+        "claude"
+      ],
+      "pricing": "Free",
+      "group": "Plugins (WordPress.org)"
+    },
+    {
+      "name": "MCP for Divi 5",
+      "description": "Build Divi 5 pages from MCP clients using the site's design system.",
+      "url": "https://wordpress.org/plugins/wiplink-mcp-for-divi-5/",
+      "category": "mcp",
+      "added": "2026-12-08",
+      "tags": [
+        "mcp",
+        "divi"
+      ],
+      "pricing": "Free",
+      "group": "Plugins (WordPress.org)"
+    },
+    {
+      "name": "Block MCP",
+      "description": "Block-level create, read, update and delete over MCP, with safety guards.",
+      "url": "https://github.com/GravityKit/block-mcp",
+      "github": "https://github.com/GravityKit/block-mcp",
+      "category": "mcp",
+      "added": "2026-12-08",
+      "tags": [
+        "mcp",
+        "block-editor"
+      ],
+      "pricing": "Free",
+      "group": "Community Servers & Libraries"
+    },
+    {
+      "name": "MainWP MCP",
+      "description": "Official MainWP server for managing many sites, with previews and approval before destructive changes.",
+      "url": "https://github.com/mainwp/mainwp-mcp",
+      "github": "https://github.com/mainwp/mainwp-mcp",
+      "category": "mcp",
+      "added": "2026-12-08",
+      "tags": [
+        "mcp",
+        "multisite-management"
+      ],
+      "pricing": "Open Source",
+      "group": "Community Servers & Libraries"
+    },
+    {
       "name": "Automattic/agent-skills",
       "description": "General-purpose WordPress expertise skills (not theme/site-creation-specific) installable globally or per-project for Codex, VS Code, and Claude Code.",
       "url": "https://github.com/Automattic/agent-skills",
@@ -1658,6 +1831,45 @@
         "wp-cli"
       ],
       "pricing": "Open Source"
+    },
+    {
+      "name": "wp-agent-skills",
+      "description": "Community collection of agent skills for plugin and theme development.",
+      "url": "https://github.com/Lonsdale201/wp-agent-skills",
+      "github": "https://github.com/Lonsdale201/wp-agent-skills",
+      "category": "agent-skills",
+      "added": "2026-12-08",
+      "tags": [
+        "agent-skills",
+        "claude"
+      ],
+      "pricing": "Open Source"
+    },
+    {
+      "name": "Bricks Skills",
+      "description": "Agent skill that produces paste-ready Bricks Builder JSON for layouts, templates and query loops.",
+      "url": "https://github.com/wpgaurav/bricks-skills",
+      "github": "https://github.com/wpgaurav/bricks-skills",
+      "category": "agent-skills",
+      "added": "2026-12-08",
+      "tags": [
+        "agent-skills",
+        "bricks"
+      ],
+      "pricing": "Free"
+    },
+    {
+      "name": "GenerateBlocks Skills",
+      "description": "Agent skills for valid GenerateBlocks V2 and Pro block markup.",
+      "url": "https://github.com/wpgaurav/generateblocks-skills",
+      "github": "https://github.com/wpgaurav/generateblocks-skills",
+      "category": "agent-skills",
+      "added": "2026-12-08",
+      "tags": [
+        "agent-skills",
+        "block-editor"
+      ],
+      "pricing": "Free"
     },
     {
       "name": "AI Engine",
@@ -1918,6 +2130,43 @@
       "pricing": "Free"
     },
     {
+      "name": "ThinkRank",
+      "description": "AI SEO plugin with meta generation, schema, llms.txt and Claude MCP support.",
+      "url": "https://wordpress.org/plugins/thinkrank/",
+      "category": "seo",
+      "added": "2026-12-08",
+      "tags": [
+        "seo",
+        "llms-txt",
+        "mcp"
+      ],
+      "pricing": "Freemium"
+    },
+    {
+      "name": "SEO Engine",
+      "description": "Writes titles and excerpts with AI and exposes SEO tasks over MCP.",
+      "url": "https://wordpress.org/plugins/seo-engine/",
+      "category": "seo",
+      "added": "2026-12-08",
+      "tags": [
+        "seo",
+        "mcp"
+      ],
+      "pricing": "Freemium"
+    },
+    {
+      "name": "Markdown for AI Agents",
+      "description": "Serves Markdown versions of content to AI agents through HTTP content negotiation.",
+      "url": "https://wordpress.org/plugins/markdown-for-ai-agents/",
+      "category": "seo",
+      "added": "2026-12-08",
+      "tags": [
+        "markdown",
+        "ai-crawlers"
+      ],
+      "pricing": "Free"
+    },
+    {
       "name": "AI Featured Image",
       "description": "One-click AI image generation using OpenAI with a free tier and Pro features for Gemini and bulk generation.",
       "url": "https://wordpress.org/plugins/ai-featured-image-generator/",
@@ -1954,6 +2203,19 @@
       "tags": [
         "images",
         "media-library"
+      ],
+      "pricing": "Freemium"
+    },
+    {
+      "name": "Modula",
+      "description": "Gallery plugin with MCP support for creating galleries and writing alt text.",
+      "url": "https://wordpress.org/plugins/modula-best-grid-gallery/",
+      "category": "image",
+      "added": "2026-12-08",
+      "tags": [
+        "gallery",
+        "mcp",
+        "alt-text"
       ],
       "pricing": "Freemium"
     },
@@ -2066,6 +2328,18 @@
         "rule-builder"
       ],
       "pricing": "Paid"
+    },
+    {
+      "name": "BEAR Bulk Editor",
+      "description": "WooCommerce bulk editor that AI assistants can operate over MCP.",
+      "url": "https://wordpress.org/plugins/woo-bulk-editor/",
+      "category": "woocommerce",
+      "added": "2026-12-08",
+      "tags": [
+        "woocommerce",
+        "mcp"
+      ],
+      "pricing": "Freemium"
     },
     {
       "name": "WooCommerce Agentic Commerce",
@@ -2636,6 +2910,45 @@
       "pricing": "Open Source"
     },
     {
+      "name": "WP Bench",
+      "description": "Official benchmark for how well language models understand WordPress development.",
+      "url": "https://github.com/WordPress/wp-bench",
+      "github": "https://github.com/WordPress/wp-bench",
+      "category": "developer-tools",
+      "added": "2026-12-08",
+      "tags": [
+        "official",
+        "benchmark"
+      ],
+      "pricing": "Open Source"
+    },
+    {
+      "name": "Agent Tools for Local",
+      "description": "Local add-on providing an MCP server, skills and project context to coding agents.",
+      "url": "https://github.com/10up/localwp-agent-tools",
+      "github": "https://github.com/10up/localwp-agent-tools",
+      "category": "developer-tools",
+      "added": "2026-12-08",
+      "tags": [
+        "mcp",
+        "local-development"
+      ],
+      "pricing": "Open Source"
+    },
+    {
+      "name": "Acorn AI",
+      "description": "Acorn package wrapping laravel/ai with Abilities API integration.",
+      "url": "https://github.com/roots/acorn-ai",
+      "github": "https://github.com/roots/acorn-ai",
+      "category": "developer-tools",
+      "added": "2026-12-08",
+      "tags": [
+        "php",
+        "abilities-api"
+      ],
+      "pricing": "Open Source"
+    },
+    {
       "name": "Agent Builder",
       "description": "Free plugin with 8 built-in AI assistants, an Assistant Trainer for unlimited custom agents, 261 tools, 26 skill packs, and free daily credits via its built-in AI provider — no API key required.",
       "url": "https://agentic-plugin.com/",
@@ -2709,6 +3022,19 @@
         "automattic"
       ],
       "pricing": "Open Source"
+    },
+    {
+      "name": "Agents API",
+      "description": "Building blocks for WordPress AI agents.",
+      "url": "https://github.com/Automattic/agents-api",
+      "github": "https://github.com/Automattic/agents-api",
+      "category": "ai-agents",
+      "added": "2026-12-08",
+      "tags": [
+        "agents",
+        "automattic"
+      ],
+      "pricing": "Free"
     },
     {
       "name": "ZipWP",
